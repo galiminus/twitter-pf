@@ -6,7 +6,7 @@
   "dependencies": {
     "bluebird": "^3.5.1",
     "dotenv": "^4.0.0",
-    "puppeteer": "^0.13.0",
+    "puppeteer": "^24.37.5",
     "redis": "^2.8.0",
     "tmp": "0.0.33",
     "twitter": "^1.7.1"
